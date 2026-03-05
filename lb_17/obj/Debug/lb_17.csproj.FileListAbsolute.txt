@@ -1,0 +1,11 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\bin\Debug\lb_17.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\bin\Debug\lb_17.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\bin\Debug\lb_17.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.Form1.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб17\lb_17\lb_17\obj\Debug\lb_17.exe.config
